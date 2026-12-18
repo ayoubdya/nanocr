@@ -5,12 +5,7 @@ on ONNX Runtime (Rust, no Tesseract, no PaddlePaddle, no scripting runtime).
 
 ## Demo
 
-Select a screen region with the region picker and paste the recognized text
-into any editor:
-
-![Screen-region capture and paste demo](assets/demo.gif)
-
-[Watch the full-resolution MP4](assets/demo.mp4) (1080p60, 9 s).
+![Demo](assets/demo.gif)
 
 ## Modes
 
