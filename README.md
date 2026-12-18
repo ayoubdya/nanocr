@@ -3,8 +3,6 @@
 `nanocr` — fast, low-memory screen-region and image OCR with PP-OCRv6 small
 on ONNX Runtime (Rust, no Tesseract, no PaddlePaddle, no scripting runtime).
 
-## Demo
-
 ![Demo](assets/demo.gif)
 
 ## Modes
