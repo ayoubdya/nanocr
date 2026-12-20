@@ -18,6 +18,14 @@ Exit status is 0 when text is printed, 1 when no text was found, 2 on error.
 
 ## Install
 
+On Arch Linux from the AUR:
+
+```bash
+yay -S nanocr
+# or
+paru -S nanocr
+```
+
 From crates.io:
 
 ```bash
